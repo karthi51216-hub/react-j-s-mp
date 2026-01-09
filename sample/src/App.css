@@ -1,4 +1,4 @@
-#root {
+/* #root {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
@@ -39,4 +39,24 @@
 
 .read-the-docs {
   color: #888;
+} */
+/* Navigation bar style */
+.navbar {
+  background-color: #333;
+  padding: 10px;
+  display: flex;
+  gap: 20px;
+}
+
+/* Normal link */
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Active link styling */
+.nav-link.active {
+  color: yellow;
+  border-bottom: 2px solid yellow;
 }
